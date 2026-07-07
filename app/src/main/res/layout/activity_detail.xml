@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@color/bgLight">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp"
+        style="@style/Widget.MaterialComponents.CardView">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Nama Pelanggan:" android:textStyle="bold"/>
+            <TextView android:id="@+id/tvDetNama" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="18sp" android:layout_marginBottom="12dp"/>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Nomor Handphone:" android:textStyle="bold"/>
+            <TextView android:id="@+id/tvDetNoHp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="18sp" android:layout_marginBottom="12dp"/>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Jenis Paket:" android:textStyle="bold"/>
+            <TextView android:id="@+id/tvDetJenis" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="18sp" android:layout_marginBottom="12dp"/>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Berat Total:" android:textStyle="bold"/>
+            <TextView android:id="@+id/tvDetBerat" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="18sp" android:layout_marginBottom="12dp"/>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Total Tagihan:" android:textStyle="bold"/>
+            <TextView android:id="@+id/tvDetHarga" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="18sp" android:textColor="@color/primaryDarkBlue" android:layout_marginBottom="12dp"/>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Status Saat Ini:" android:textStyle="bold"/>
+            <TextView android:id="@+id/tvDetStatus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="18sp" android:textStyle="bold"/>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnEditDetail"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="Edit Transaksi"
+        android:layout_marginBottom="12dp"
+        style="@style/Widget.MaterialComponents.Button"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnHapusDetail"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="Hapus Transaksi"
+        android:backgroundTint="#D32F2F"
+        style="@style/Widget.MaterialComponents.Button"/>
+</LinearLayout>
